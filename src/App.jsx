@@ -3,8 +3,10 @@ import { Pause, Play } from 'lucide-react';
 import { FallingLeaves, PointerBurst } from './components/FallingParticles';
 import { GatefoldCover } from './components/GatefoldCover';
 import { MainInvitation } from './components/MainInvitation';
+import { ErrorScreen } from './components/ErrorScreen';
+import { SITE_SUSPENDED } from './data/weddingData';
 
-export default function App() {
+function WeddingInvitationApp() {
   const [stage, setStage] = useState('closed');
   const [particlesActive, setParticlesActive] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -75,4 +77,8 @@ export default function App() {
       )}
     </div>
   );
+}
+
+export default function App() {
+  return SITE_SUSPENDED ? <ErrorScreen /> : <WeddingInvitationApp />;
 }

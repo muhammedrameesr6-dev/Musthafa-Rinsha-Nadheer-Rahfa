@@ -1,3 +1,6 @@
+// Flip to false to restore the full wedding invitation website.
+export const SITE_SUSPENDED = true;
+
 export const WEDDING_TARGET_MS = new Date('2027-01-03T11:00:00+05:30').getTime();
 
 export const VENUE = {
