@@ -1,5 +1,5 @@
 // Flip to true to show the temporary suspension screen.
-export const SITE_SUSPENDED = true;
+export const SITE_SUSPENDED = false;
 
 export const WEDDING_TARGET_MS = new Date('2027-01-03T11:00:00+05:30').getTime();
 
